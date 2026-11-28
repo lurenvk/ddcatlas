@@ -1,0 +1,39 @@
+ddcatlas
+Copyright (c) 2026 Zhu Ruiheng
+Licensed under the MIT License. See LICENSE.
+
+THIRD-PARTY SOFTWARE
+
+This project depends on third-party open source software. The full list with
+license texts is generated at release time by `cargo about generate` and
+published as THIRD-PARTY.md. Every dependency must pass `cargo deny check
+licenses` in CI; copyleft licenses (GPL / AGPL / LGPL / SSPL) are rejected.
+
+No third-party source code is vendored, copied or adapted into this
+repository. Where an existing tool's behaviour is documented, only its
+observable behaviour is referenced, never its implementation.
+
+TRADEMARKS
+
+DDC/CI, DisplayPort and Display Data Channel are trademarks of VESA.
+HDMI is a trademark of HDMI Licensing Administrator, Inc.
+USB and USB Type-C are trademarks of USB Implementers Forum.
+All monitor manufacturer names and model names are the property of their
+respective owners.
+
+This project is not affiliated with, endorsed by, or certified by VESA,
+HDMI LA, USB-IF, or any monitor manufacturer. Model names appear only to
+describe hardware that has been tested (reported as "tested on"), never as an
+endorsement or certification claim.
+
+DATA
+
+Capability profiles in this repository are produced from measurements on
+physical hardware. They contain only the facts needed to drive the display:
+manufacturer id, model name, product code, firmware revision when readable,
+the MCCS feature codes that responded, and the observed reachability of the
+control channel.
+
+Profiles must not contain EDID serial numbers, host names, user names, file
+paths, or any other identifier that could single out a person or a specific
+device. No display content is recorded, transmitted or used for training.
