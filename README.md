@@ -9,8 +9,10 @@ before you switch into a black screen you cannot switch out of.
 <!-- TODO(demo): 录屏 GIF 1 — 手伸到显示器背后摸按钮 → 一次快捷键，画面瞬间切换 -->
 <!-- TODO(demo): 录屏 GIF 2 — ddcatlas probe 跑完，终端吐出这台屏的真实能力 -->
 
-Status: **design stage**. The probing engine lands first; nothing here talks to
-your hardware yet.
+Status: **interaction prototype**. The panel runs against a simulated display:
+the three-outcome answer model, the watchdog rollback and the verdict logic are
+real, the DDC channel is not wired yet. `cargo run` starts it; nothing it does
+can touch your hardware.
 
 ---
 
@@ -64,6 +66,15 @@ the second. See [docs/adaptation.md](docs/adaptation.md).
 # winget install ddcatlas
 # brew install ddcatlas
 ```
+
+From source, to see the interaction before any hardware is involved:
+
+```bash
+cargo run
+```
+
+Keys `Y` / `D` / `N` answer the experiment, `Enter` advances, `Esc` aborts and
+restores the previous source.
 
 ## Quick start
 

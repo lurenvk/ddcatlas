@@ -1,0 +1,9 @@
+[package]
+name = "ddcatlas"
+version = "0.0.1"
+edition = "2021"
+description = "Interrogate your monitor: find out which inputs it really supports"
+license = "MIT"
+
+[dependencies]
+eframe = "0.38.0"
