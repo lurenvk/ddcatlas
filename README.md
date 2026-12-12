@@ -41,6 +41,11 @@ narrow the hypothesis. Evidence comes from three independent sources — registe
 readback, display topology changes, and (optionally) a camera frame judged
 locally.
 
+The operator's own eyes are the first sensor, so the question is shown on a
+panel pinned to a display that is **not** being switched, and answered in three
+states — dark, another machine, unchanged — rather than a yes/no. See
+[docs/probe-panel.md](docs/probe-panel.md).
+
 Every write is preceded by a check that a rollback path exists. If the control
 channel drops mid-experiment, a watchdog restores the previous source.
 

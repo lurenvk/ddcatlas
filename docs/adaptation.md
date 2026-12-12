@@ -55,6 +55,9 @@ panel and says "switch to USB-C", sweeping 17 values wastes half a minute. The
 probe runs a ranked hypothesis list (`15, 17, 18, 27, 19, …`) and stops at the
 first value the display accepts.
 
+How the operator reports what they see during a probe is defined separately, in
+[probe-panel.md](probe-panel.md).
+
 ## What each swap costs
 
 | Swap | What changed | Path | Cost |
