@@ -44,6 +44,13 @@ locally.
 Every write is preceded by a check that a rollback path exists. If the control
 channel drops mid-experiment, a watchdog restores the previous source.
 
+What was learned is stored in two places, because two different kinds of fact
+are involved: a **capability profile** (which input values this monitor model
+accepts) is shared and contributed upstream, while a **binding** (which port the
+other machine is plugged into on your desk) stays local and never leaves the
+machine. Swapping a monitor only touches the first; moving a cable only touches
+the second. See [docs/adaptation.md](docs/adaptation.md).
+
 ## Install
 
 <!-- TODO: fill in once M0 is tagged -->
@@ -57,6 +64,8 @@ channel drops mid-experiment, a watchdog restores the previous source.
 
 <!-- TODO: fill in once M0 is tagged -->
 ```bash
+ddcatlas detect             # every attached display: identity, cache status
+ddcatlas adapt              # after swapping hardware: reuse, verify, probe only what is new
 ddcatlas probe --dry-run    # read only, no writes, shows the plan
 ddcatlas probe              # measure and save a capability profile
 ddcatlas set HDMI-1         # switch, using only values proven on this display
